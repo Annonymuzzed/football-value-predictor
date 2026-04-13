@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+__pycache__/
+.DS_Store
+*.pyc
+
+# Large raw data files (too big for GitHub)
+notebooks/data/
+data/raw/
+
+# Allow processed data (needed by Streamlit app)
+!data/processed/
+!data/processed/*.csv
